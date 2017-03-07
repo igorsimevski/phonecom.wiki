@@ -3,8 +3,7 @@ Changes:
 |Before|After|
 |------|-----|
 |List Accounts
-
-
+```
 "responses": {
   "200": {
     "description": "OK",
@@ -15,9 +14,12 @@ Changes:
   "401": {
     "$ref": "#/responses/response401"
   }
-},|List Accounts
+},
+```
+|
+List Accounts
 
-"responses": {
+```"responses": {
   "200": {
     "description": "OK",
     "schema": {
@@ -27,4 +29,6 @@ Changes:
   "401": {
     "$ref": "#/responses/response401"
   }
-},|
+},
+```
+|
