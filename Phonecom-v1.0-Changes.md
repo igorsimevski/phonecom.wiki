@@ -934,7 +934,7 @@ Changed:
 to
 
 <pre>
-"ListDevices": {
+<b>"ListDevices"</b>: {
   "type": "object",
   "properties": {
     "filters": {
@@ -956,6 +956,213 @@ to
       "type": "array",
       "items": {
         "$ref": "#/definitions/DeviceFull"
+      }
+    }</b>
+  }
+}</pre>
+
+<hr>
+
+`ListDevicesSummary` Removed
+
+`DevicesFull` Removed
+
+`DevicesSummary` Removed
+
+<hr>
+
+<pre>
+<b>"ListExpressServiceCodesFull"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdArray"
+    },
+    <b>"sort": {
+      "$ref": "#/definitions/SortIdArray"
+    }</b>,
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "$ref": "#/definitions/ExpressServiceCodesFull"
+    }</b>
+  }
+}</pre>
+
+to
+
+<pre>
+<b>"ListExpressServiceCodes"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdArray"
+    },
+    <b>"sort": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/SortId"
+      }
+    }</b>,
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/ExpressServiceCodeFull"
+      }
+    }</b>
+  }
+}</pre>
+
+<hr>
+
+`ExpressServiceCodesFull` Removed
+
+`ListExtensionsFull` to `ListExtensions`
+
+`ListExtensionsSummary` Removed
+
+`ListCallerIdsFull` to `ListCallerIds`
+
+`ListCallerIdsSummary` Removed
+
+`ListContactsFull` to `ListContacts`
+
+`ListContactsSummary Removed
+
+<hr>
+
+<pre>
+<b>"ListGroupsFull"</b>: {
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "$ref": "#/definitions/GroupsFull"
+    }</b>
+  }
+}</pre>
+
+to
+
+<pre>
+<b>"ListGroups"</b>: {
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/GroupFull"
+      }
+    }</b>
+  }
+}</pre>
+
+<hr>
+
+`GroupsFull` Removed
+
+`ListGroupsSummary` Removed
+
+`GroupsSummary` Removed
+
+</hr>
+
+<pre>
+<b>"ListMediaFull"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/MediaFull"
+      }
+    }</b>
+  }
+}</pre>
+
+to
+
+<pre>
+<b>"ListMediaFull"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/MediaSummary"
       }
     }</b>
   }
