@@ -115,7 +115,12 @@ Changes:
 *Before* `"description": "Fetch a list of call logs associated with your account."`  
 *After* `"description": "See Call Logs for more detail."`
 
-### Get call log doesn't exist
+## Get call log
+
+*Before*  
+Existed  
+*After*  
+Removed
 
 ## List Devices
 
