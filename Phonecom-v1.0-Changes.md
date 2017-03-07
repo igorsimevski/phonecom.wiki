@@ -897,17 +897,12 @@ Property `url` changed to `uri`
 
 <hr>
 
-Changed `ListAccountsFull` to `ListAccounts`
-
-`ListAccountsSummary` Removed
-
-Changed `ListApplicationsFull` to `ListApplications`
-
-`ListApplicationsSummary` Removed
-
-Changed `ListCallLogsFull` to `ListCallLogs`
-
-`ListCallLogsSummary` Removed
+Changed `ListAccountsFull` to `ListAccounts`  
+`ListAccountsSummary` Removed  
+Changed `ListApplicationsFull` to `ListApplications`  
+`ListApplicationsSummary` Removed  
+Changed `ListCallLogsFull` to `ListCallLogs`  
+`ListCallLogsSummary` Removed  
 
 <hr>
 
