@@ -488,6 +488,8 @@ The create group params are added
 }
 </pre>
 
+`ListPhoneNumbersSummary` Removed  
+
 ## List Queues
 
 *Before*
