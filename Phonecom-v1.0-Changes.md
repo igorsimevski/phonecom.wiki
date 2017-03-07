@@ -1033,23 +1033,15 @@ to
 
 <hr>
 
-`ExpressServiceCodesFull` Removed
-
-`ListExpressServiceCodesSummary` Removed
-
-`ExpressServiceCodesSummary` Removed
-
-`ListExtensionsFull` to `ListExtensions`
-
-`ListExtensionsSummary` Removed
-
-`ListCallerIdsFull` to `ListCallerIds`
-
-`ListCallerIdsSummary` Removed
-
-`ListContactsFull` to `ListContacts`
-
-`ListContactsSummary` Removed
+`ExpressServiceCodesFull` Removed  
+`ListExpressServiceCodesSummary` Removed  
+`ExpressServiceCodesSummary` Removed  
+`ListExtensionsFull` to `ListExtensions`  
+`ListExtensionsSummary` Removed  
+`ListCallerIdsFull` to `ListCallerIds`  
+`ListCallerIdsSummary` Removed  
+`ListContactsFull` to `ListContacts`  
+`ListContactsSummary` Removed  
 
 <hr>
 
