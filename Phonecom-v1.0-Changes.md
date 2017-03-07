@@ -1641,8 +1641,8 @@ to
 
 <hr>
 
-`PhoneNumbersRegionsFull` Removed
-
+`CallLogSummary` Removed  
+`PhoneNumbersRegionsFull` Removed  
 `ExpressServiceCodeSummary` Removed
 
 <hr>
