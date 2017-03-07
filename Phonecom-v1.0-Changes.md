@@ -1741,14 +1741,50 @@ Changed `AvailableNumberFull` to `AvailableNumbersFull`
 <hr>
 
 In "PhoneNumbersRegionFull":  
-`npa` changed type from `string` to `integer`
+`npa` changed type from `string` to `integer`  
 `nxx` changed type from `string` to `integer`
 
 <hr>
 
-`GroupByListPhoneNumbersRegions` Removed
-
+`GroupByListPhoneNumbersRegions` Removed  
 `SortIdArray` Removed
 
 <hr>
 
+In "FilterListAvailableNumbers":  
+```
+"npa": {
+  "type": "array",
+  "items": {
+    "type": "integer"
+  }
+}
+```
+
+to
+
+```
+"npa": {
+  "type": "integer"
+}
+```
+
+<hr>
+
+In "FilterListPhoneNumbersRegions":  
+```
+"npa": {
+  "type": "array",
+  "items": {
+    "type": "integer"
+  }
+}
+```
+
+to
+
+```
+"npa": {
+  "type": "integer"
+}
+```
