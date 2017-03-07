@@ -1047,7 +1047,7 @@ to
 
 `ListContactsFull` to `ListContacts`
 
-`ListContactsSummary Removed
+`ListContactsSummary` Removed
 
 <hr>
 
