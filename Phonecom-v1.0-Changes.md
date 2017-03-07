@@ -1033,6 +1033,10 @@ to
 
 `ExpressServiceCodesFull` Removed
 
+`ListExpressServiceCodesSummary` Removed
+
+`ExpressServiceCodesSummary` Removed
+
 `ListExtensionsFull` to `ListExtensions`
 
 `ListExtensionsSummary` Removed
