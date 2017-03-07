@@ -110,5 +110,212 @@ Changes:
 }
 </pre>
 
-*Before* `"description": "See Call Logs for more detail."`
+*Before* `"description": "See Call Logs for more detail."`  
 *After* `"description": "Fetch a list of call logs associated with your account."`
+
+### Get call log doesn't exist
+
+## List Devices
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListDevices<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListDevices
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Express Service Codes
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListExpressServiceCodes<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListExpressServiceCodes"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Extensions
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListExtensions<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListExtensions"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Caller Ids
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListCallerIds<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListCallerIds"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Contacts
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListContacts<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListContacts"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## Replace Contact
+
+Replace Contact is placed under this path:  
+`"/accounts/{account_id}/extensions/{extension_id}/contacts/{contact_id}"`  
+Previously it was under this:  
+`"/accounts/{account_id}/extensions/{extension_id}/contacts"`
+
+This parameter is added:  
+```
+{
+  "$ref": "#/parameters/contactIdParam"
+}
+```
+
