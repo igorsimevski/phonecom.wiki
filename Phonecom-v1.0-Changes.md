@@ -1711,7 +1711,7 @@ to
 
 <hr>
 
-In "Members":
+In "SmsFull":
 
 Changed:  
 From `"description": "The Full SMS Object includes all of the properties in the SMS Summary Object, along with several more."`  
