@@ -965,11 +965,9 @@ Changed `ListCallLogsFull` to `ListCallLogs`
 
 <hr>
 
-`ListDevicesSummary` Removed
-
-`DevicesFull` Removed
-
-`DevicesSummary` Removed
+`ListDevicesSummary` Removed  
+`DevicesFull` Removed  
+`DevicesSummary` Removed  
 
 <hr>
 
