@@ -4,7 +4,7 @@ Changes:
 |------|-----|
 |List Accounts
 ```
-"responses": {
+<ul><li>"responses": {</ul></li>
   "200": {
     "description": "OK",
     "schema": {
