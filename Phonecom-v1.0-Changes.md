@@ -2,7 +2,7 @@ Changes:
 
 |Before|After|
 |------|-----|
-List Accounts
+|List Accounts
 
 "responses": {
   "200": {
@@ -26,4 +26,4 @@ List Accounts
   "401": {
     "$ref": "#/responses/response401"
   }
-},
+},|
