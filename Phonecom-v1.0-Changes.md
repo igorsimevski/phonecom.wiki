@@ -2,6 +2,7 @@ Changes:
 
 ## List Accounts
 
+*Before*
 <pre>
 "responses": {
   "200": {
@@ -16,6 +17,7 @@ Changes:
 }
 </pre>
 
+*After*
 <pre>
 "responses": {
   "200": {
