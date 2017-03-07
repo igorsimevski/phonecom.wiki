@@ -1167,3 +1167,276 @@ to
     }</b>
   }
 }</pre>
+
+<hr>
+
+<pre>
+<b>"ListMenusFull"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "$ref": "#/definitions/MenusFull"
+    }</b>
+  }
+}</pre>
+
+to
+
+<b>"ListMenus"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/MenuFull"
+      }
+    }</b>
+  }
+}</pre>
+
+<hr>
+
+`ListMenusSummary` Removed
+
+`MenusFull` Removed
+
+`MenusSummary` Removed
+
+<hr>
+
+<pre>
+<b>"ListPhoneNumbersFull"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNamePhoneNumberArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdNamePhoneNumber"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "$ref": "#/definitions/PhoneNumbersFull"
+    }</b>
+  }
+}</pre>
+
+to
+
+<pre>
+<b>"ListPhoneNumbers"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNamePhoneNumberArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdNamePhoneNumber"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "description": "Array of Contact Phone Number Objects. See below for details.",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/PhoneNumberContact"
+      }
+    }</b>
+  }
+}</pre>
+
+<hr>
+
+`PhoneNumbersFull` Removed
+
+`PhoneNumbersSummary` Removed
+
+<hr>
+
+<pre>
+<b>"ListQueuesFull"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "$ref": "#/definitions/Queues"
+    }</b>
+  }
+}</pre>
+
+to
+
+<pre>
+<b>"ListQueues"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/QueueFull"
+      }
+    }</b>
+  }
+}</pre>
+
+<hr>
+
+`Queues` Removed
+
+`ListQueuesSummary` Removed
+
+`QueuesSummary` Removed
+
+<hr>
+
+<pre>
+<b>"ListRoutesFull"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "$ref": "#/definitions/RoutesFull"
+    }</b>
+  }
+}</pre>
+
+to
+
+<pre>
+<b>"ListRoutes"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/RouteFull"
+      }
+    }</b>
+  }
+}</pre>
+
+<hr>
+
+`RoutesFull` Removed
+
+`ListRoutesSummary` Removed
+
+`RoutesSummary` Removed
+
+`ListSchedulesFull` to `ListSchedules`
+
+`ListSchedulesSummary` Removed
+
+`ListSmsFull` to `ListSms`
+
+`ListSmsSummary` Removed
+
+`ListTrunksFull` to `ListTrunks`
+
+`ListTrunksSummary` Removed
+
+<hr>
+
