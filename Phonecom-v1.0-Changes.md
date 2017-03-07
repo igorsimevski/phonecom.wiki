@@ -874,9 +874,8 @@ Added:
 
 In "CreateSubaccountParams"  
 Changed description of `username` property:  
-`"description": "Sub account user name"`  
-to  
-`"description": "Sub account password"`  
+*Before* `"description": "Sub account user name"`  
+*After* `"description": "Sub account password"`  
 
 <hr>
 
@@ -908,6 +907,8 @@ Changed `ListCallLogsFull` to `ListCallLogs`
 <hr>
 
 Changed:  
+*Before*  
+
 <pre>
 <b>"ListDevicesFull"</b>: {
   "type": "object",
@@ -933,7 +934,7 @@ Changed:
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
 <b>"ListDevices"</b>: {
