@@ -494,7 +494,7 @@ The create group params are added
   "200": {
     "description": "OK",
     "schema": {
-      "$ref": "#/definitions/ListQueuesFull"
+      "$ref": "#/definitions/ListQueues<b>Full</b>"
     }
   },
   "401": {
@@ -595,6 +595,207 @@ The create group params are added
     "$ref": "#/responses/response401"
   },
   "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Sms
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListSms<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListSms"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## Get Sms
+Sms id type changed from `integer` to `string`
+
+## List Subaccounts
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListAccounts<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListAccounts"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Trunks
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListTrunks<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListTrunks"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Available Phone Numbers
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListAvailableNumbers<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "429": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListAvailableNumbers"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "429": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+This parameter is removed:  
+```
+{
+  "$ref": "#/parameters/filterIsTollFree"
+}
+```
+
+## List Available Phone Number Regions
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListPhoneNumbersRegions<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "429": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListPhoneNumbersRegions"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "429": {
     "$ref": "#/responses/response403"
   }
 }
