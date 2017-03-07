@@ -371,3 +371,231 @@ The create group params are added
   }
 }
 ```
+
+## List Media
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListMedia<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListMedia"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Menus
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListMenus<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListMenus"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Phone Numbers
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListPhoneNumbers<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListPhoneNumbers"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Queues
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListQueuesFull"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListQueues"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Routes
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListRoutes<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListRoutes"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## List Schedules
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListSchedules<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListSchedules"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
