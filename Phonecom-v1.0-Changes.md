@@ -1529,7 +1529,7 @@ to
       "$ref": "#/definitions/PhoneNumbersRegionsFull"
     }</b>
   }
-}</pre<
+}</pre>
 
 to
 
@@ -1572,6 +1572,22 @@ to
 `PhoneNumbersRegionsFull` Removed
 
 `ExpressServiceCodeSummary` Removed
+
+<hr>
+
+In "ExtensionSummary"  
+Changed `description`:  
+From `"description": "The Full Extension Object has the same properties as the Extension Summary Object, along with the following:"`  
+To `"description": "The Extension Summary Object is used to briefly represent an extension. It can be seen in several places throughout this API. Here are the properties:"`  
+
+Removed:  
+```
+"required": [
+  "id",
+  "name",
+  "extension"
+],
+```
 
 <hr>
 
