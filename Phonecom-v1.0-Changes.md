@@ -906,7 +906,6 @@ Changed `ListCallLogsFull` to `ListCallLogs`
 
 <hr>
 
-Changed:  
 *Before*  
 
 <pre>
@@ -974,6 +973,8 @@ Changed:
 
 <hr>
 
+*Before* 
+  
 <pre>
 <b>"ListExpressServiceCodesFull"</b>: {
   "type": "object",
@@ -999,7 +1000,7 @@ Changed:
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
 <b>"ListExpressServiceCodes"</b>: {
@@ -1046,6 +1047,7 @@ to
 
 <hr>
 
+*Before*  
 <pre>
 <b>"ListGroupsFull"</b>: {
   "properties": {
@@ -1070,7 +1072,7 @@ to
   }
 }</pre>
 
-to
+*After*
 
 <pre>
 <b>"ListGroups"</b>: {
@@ -1109,6 +1111,7 @@ to
 
 </hr>
 
+*Before*  
 <pre>
 <b>"ListMediaFull"</b>: {
   "type": "object",
@@ -1137,10 +1140,10 @@ to
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
-<b>"ListMediaFull"</b>: {
+<b>"ListMedia"</b>: {
   "type": "object",
   "properties": {
     "filters": {
@@ -1173,6 +1176,7 @@ to
 
 <hr>
 
+*Before*  
 <pre>
 <b>"ListMenusFull"</b>: {
   "type": "object",
@@ -1198,7 +1202,7 @@ to
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
 <b>"ListMenus"</b>: {
@@ -1230,14 +1234,13 @@ to
 
 <hr>
 
-`ListMenusSummary` Removed
-
-`MenusFull` Removed
-
+`ListMenusSummary` Removed  
+`MenusFull` Removed  
 `MenusSummary` Removed
 
 <hr>
 
+*Before*  
 <pre>
 <b>"ListPhoneNumbersFull"</b>: {
   "type": "object",
@@ -1263,7 +1266,7 @@ to
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
 <b>"ListPhoneNumbers"</b>: {
@@ -1296,12 +1299,12 @@ to
 
 <hr>
 
-`PhoneNumbersFull` Removed
-
+`PhoneNumbersFull` Removed  
 `PhoneNumbersSummary` Removed
 
 <hr>
 
+*Before*  
 <pre>
 <b>"ListQueuesFull"</b>: {
   "type": "object",
@@ -1327,7 +1330,7 @@ to
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
 <b>"ListQueues"</b>: {
@@ -1359,14 +1362,13 @@ to
 
 <hr>
 
-`Queues` Removed
-
-`ListQueuesSummary` Removed
-
+`Queues` Removed  
+`ListQueuesSummary` Removed  
 `QueuesSummary` Removed
 
 <hr>
 
+*Before*  
 <pre>
 <b>"ListRoutesFull"</b>: {
   "type": "object",
@@ -1392,7 +1394,7 @@ to
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
 <b>"ListRoutes"</b>: {
@@ -1424,26 +1426,19 @@ to
 
 <hr>
 
-`RoutesFull` Removed
-
-`ListRoutesSummary` Removed
-
-`RoutesSummary` Removed
-
-`ListSchedulesFull` to `ListSchedules`
-
-`ListSchedulesSummary` Removed
-
-`ListSmsFull` to `ListSms`
-
-`ListSmsSummary` Removed
-
-`ListTrunksFull` to `ListTrunks`
-
+`RoutesFull` Removed  
+`ListRoutesSummary` Removed  
+`RoutesSummary` Removed  
+`ListSchedulesFull` to `ListSchedules`  
+`ListSchedulesSummary` Removed  
+`ListSmsFull` to `ListSms`  
+`ListSmsSummary` Removed  
+`ListTrunksFull` to `ListTrunks`  
 `ListTrunksSummary` Removed
 
 <hr>
 
+*Before*  
 <pre>
 <b>"ListAvailableNumbersFull"</b>: {
   "type": "object",
@@ -1469,7 +1464,7 @@ to
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
 <b>"ListAvailableNumbers"</b>: {
@@ -1506,7 +1501,7 @@ to
 
 <hr>
 
-Changed:  
+*Before*  
 <pre>"AvailableNumbersFull": {
   "type": "array",
   "items": {
@@ -1514,7 +1509,7 @@ Changed:
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
 "AvailableNumbersFull": {
@@ -1570,6 +1565,7 @@ to
 
 <hr>
 
+*Before*  
 <pre>
 <b>"ListPhoneNumbersRegionsFull"</b>: {
   "type": "object",
@@ -1598,7 +1594,7 @@ to
   }
 }</pre>
 
-to
+*After*  
 
 <pre>
 <b>"ListPhoneNumbersRegions"</b>: {
@@ -1643,9 +1639,8 @@ to
 <hr>
 
 In "ExtensionSummary"  
-Changed `description`:  
-From `"description": "The Full Extension Object has the same properties as the Extension Summary Object, along with the following:"`  
-To `"description": "The Extension Summary Object is used to briefly represent an extension. It can be seen in several places throughout this API. Here are the properties:"`  
+*Before* `"description": "The Full Extension Object has the same properties as the Extension Summary Object, along with the following:"`  
+*After* `"description": "The Extension Summary Object is used to briefly represent an extension. It can be seen in several places throughout this API. Here are the properties:"`  
 
 Removed:  
 ```
@@ -1658,6 +1653,7 @@ Removed:
 
 <hr>
 
+*Before*  
 In "ContactFull":  
 
 ```
@@ -1666,7 +1662,7 @@ In "ContactFull":
 }
 ```
 
-to
+*After*  
 
 ```
 "emails": {
@@ -1678,6 +1674,8 @@ to
 }
 ```
 
+*Before*  
+
 ```
 "phone_numbers": {
   "type": "array",
@@ -1687,7 +1685,7 @@ to
 }
 ```
 
-to
+*After*  
 
 ```
 "phone_numbers": {
@@ -1699,13 +1697,15 @@ to
 }
 ```
 
+*Before*  
+
 ```
 "addresses": {
   "$ref": "#/definitions/Addresses"
 }
 ```
 
-to
+*After*  
 
 ```
 "addresses": {
@@ -1725,13 +1725,14 @@ to
 
 In "MenuFull":
 
+*Before*  
 ```
 "options": {
   "$ref": "#/definitions/OptionsListMenus"
 }
 ```
 
-to
+*After*  
 
 ```
 "options": {
@@ -1745,21 +1746,21 @@ to
 
 <hr>
 
-`OptionsListMenus` Removed
-
+`OptionsListMenus` Removed  
 `PhoneNumberSummary` Removed
 
 <hr>
 
 In "QueueFull":  
 
+*Before*  
 ```
 "members": {
   "$ref": "#/definitions/Members"
 }
 ```
 
-to
+*After*  
 
 ```
 "members": {
@@ -1779,9 +1780,8 @@ to
 
 In "SmsFull":
 
-Changed:  
-From `"description": "The Full SMS Object includes all of the properties in the SMS Summary Object, along with several more."`  
-To `"description": "The Full SMS Object is identical to the SMS Summary Object. See above for details."`
+*Before* `"description": "The Full SMS Object includes all of the properties in the SMS Summary Object, along with several more."`  
+*After* `"description": "The Full SMS Object is identical to the SMS Summary Object. See above for details."`
 
 <hr>
 
@@ -1818,6 +1818,8 @@ In "PhoneNumbersRegionFull":
 <hr>
 
 In "FilterListAvailableNumbers":  
+
+*Before*  
 ```
 "npa": {
   "type": "array",
@@ -1827,7 +1829,7 @@ In "FilterListAvailableNumbers":
 }
 ```
 
-to
+*After*  
 
 ```
 "npa": {
@@ -1838,6 +1840,8 @@ to
 <hr>
 
 In "FilterListPhoneNumbersRegions":  
+
+*Before*  
 ```
 "npa": {
   "type": "array",
@@ -1847,7 +1851,7 @@ In "FilterListPhoneNumbersRegions":
 }
 ```
 
-to
+*After*  
 
 ```
 "npa": {
