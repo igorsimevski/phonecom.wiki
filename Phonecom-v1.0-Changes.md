@@ -1303,6 +1303,8 @@ to
 
 `PhoneNumbersFull` Removed
 
+`ListPhoneNumbersSummary` Removed
+
 `PhoneNumbersSummary` Removed
 
 <hr>
