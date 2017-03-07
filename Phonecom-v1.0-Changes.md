@@ -1440,3 +1440,138 @@ to
 
 <hr>
 
+<pre>
+<b>"ListAvailableNumbersFull"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterListAvailableNumbers"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortListAvailableNumbers"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "$ref": "#/definitions/AvailableNumbersFull"
+    }</b>
+  }
+}</pre>
+
+to
+
+<pre>
+<b>"ListAvailableNumbers"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterListAvailableNumbers"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortListAvailableNumbers"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/AvailableNumbersFull"
+      }
+    }</b>
+  }
+}</pre>
+
+<hr>
+
+`ListAvailableNumbersSummary` Removed
+
+`AvailableNumbersSummary` Removed
+
+<hr>
+
+<pre>
+<b>"ListPhoneNumbersRegionsFull"</b>: {
+  "type": "object",
+  "properties": {
+    "group_by": {
+      "$ref": "#/definitions/GroupByListPhoneNumbersRegions"
+    },
+    "filters": {
+      "$ref": "#/definitions/FilterListPhoneNumbersRegions"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortListPhoneNumbersRegions"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "$ref": "#/definitions/PhoneNumbersRegionsFull"
+    }</b>
+  }
+}</pre<
+
+to
+
+<pre>
+<b>"ListPhoneNumbersRegions"</b>: {
+  "type": "object",
+  "properties": {
+    "group_by": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "filters": {
+      "$ref": "#/definitions/FilterListPhoneNumbersRegions"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortListPhoneNumbersRegions"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/PhoneNumbersRegionFull"
+      }
+    }</b>
+  }
+}</pre>
+
+<hr>
+
+`PhoneNumbersRegionsFull` Removed
+
+`ExpressServiceCodeSummary` Removed
+
+<hr>
+
