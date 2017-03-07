@@ -891,3 +891,72 @@ Property `url` changed to `uri`
 
 <hr>
 
+Changed `ListAccountsFull` to `ListAccounts`
+
+`ListAccountsSummary` Removed
+
+Changed `ListApplicationsFull` to `ListApplications`
+
+`ListApplicationsSummary` Removed
+
+Changed `ListCallLogsFull` to `ListCallLogs`
+
+`ListCallLogsSummary` Removed
+
+<hr>
+
+Changed:  
+<pre>
+<b>"ListDevicesFull"</b>: {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "$ref": "#/definitions/DevicesFull"
+    }</b>
+  }
+}</pre>
+
+to
+
+<pre>
+"ListDevices": {
+  "type": "object",
+  "properties": {
+    "filters": {
+      "$ref": "#/definitions/FilterIdNameArray"
+    },
+    "sort": {
+      "$ref": "#/definitions/SortIdName"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer"
+    },
+    <b>"items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/DeviceFull"
+      }
+    }</b>
+  }
+}</pre>
