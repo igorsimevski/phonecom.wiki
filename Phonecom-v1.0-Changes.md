@@ -2,7 +2,8 @@ Changes:
 
 |Before|After|
 |------|-----|
-|List Accounts "responses": {
+|List Accounts
+"responses": {
   "200": {
     "description": "OK",
     "schema": {
