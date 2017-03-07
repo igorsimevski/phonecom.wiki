@@ -1512,6 +1512,71 @@ to
 
 <hr>
 
+Changed:  
+<pre>"AvailableNumbersFull": {
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/AvailableNumberFull"
+  }
+}</pre>
+
+to
+
+<pre>
+"AvailableNumbersFull": {
+  "description": "The Full Available Phone Number Object includes the properties in the Summary Object, along with the following:",
+  "type": "object",
+  "properties": {
+    "phone_number": {
+      "type": "string",
+      "description": "Phone number, in E.164 format"
+    },
+    "formatted": {
+      "type": "string",
+      "description": "Human-readable formatted version of the phone number"
+    },
+    "price": {
+      "type": "integer",
+      "description": "The one-time initial price for this number, in USD. Some numbers show REQUEST_QUOTE here. Please contact our sales department if you are interested in these numbers."
+    },
+    "is_toll_free": {
+      "type": "boolean",
+      "description": "Whether the number is toll-free"
+    },
+    "country_code": {
+      "type": "string",
+      "description": "The international dialing prefix for this number. For US and Canadian numbers, for example, this will be \"1\"."
+    },
+    "npa": {
+      "type": "string",
+      "description": "Area code (a.k.a. NPA). Included for North American numbers only."
+    },
+    "nxx": {
+      "type": "string",
+      "description": "Second 3 digits (a.k.a. NXX). Included for North American numbers only."
+    },
+    "xxxx": {
+      "type": "string",
+      "description": "Last 4 digits (a.k.a. XXXX). Included for North American numbers only."
+    },
+    "city": {
+      "type": "string",
+      "description": "City with which this number is associated, if known. Otherwise NULL."
+    },
+    "province": {
+      "type": "string",
+      "description": "State or Province with which this number is associated, if known. Postal Code. Otherwise NULL."
+    },
+    "country": {
+      "type": "string",
+      "description": "Country with which this number is associated, if known. Otherwise NULL."
+    }
+  }
+}
+</pre>
+
+<hr>
+
 <pre>
 <b>"ListPhoneNumbersRegionsFull"</b>: {
   "type": "object",
