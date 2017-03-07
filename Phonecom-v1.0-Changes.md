@@ -319,3 +319,55 @@ This parameter is added:
 }
 ```
 
+## List Groups
+
+*Before*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListGroups<b>Full</b>"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+*After*
+<pre>
+"responses": {
+  "200": {
+    "description": "OK",
+    "schema": {
+      "$ref": "#/definitions/ListGroups"
+    }
+  },
+  "401": {
+    "$ref": "#/responses/response401"
+  },
+  "403": {
+    "$ref": "#/responses/response403"
+  }
+}
+</pre>
+
+## Replace Group
+
+The create group params are added  
+```
+{
+  "name": "data",
+  "in": "body",
+  "description": "Group name",
+  "required": true,
+  "schema": {
+    "$ref": "#/definitions/CreateGroupParams"
+  }
+}
+```
