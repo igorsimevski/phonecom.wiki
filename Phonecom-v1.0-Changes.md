@@ -1197,6 +1197,7 @@ to
 
 to
 
+<pre>
 <b>"ListMenus"</b>: {
   "type": "object",
   "properties": {
@@ -1588,6 +1589,166 @@ Removed:
   "extension"
 ],
 ```
+
+<hr>
+
+In "ContactFull":  
+
+```
+"emails": {
+  "$ref": "#/definitions/Emails"
+}
+```
+
+to
+
+```
+"emails": {
+  "description": "Array of Contact Email Objects. See below for details.",
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/Email"
+  }
+}
+```
+
+```
+"phone_numbers": {
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/PhoneNumberContact"
+  }
+}
+```
+
+to
+
+```
+"phone_numbers": {
+  "description": "Array of Contact Phone Number Objects. See below for details.",
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/PhoneNumberContact"
+  }
+}
+```
+
+```
+"addresses": {
+  "$ref": "#/definitions/Addresses"
+}
+```
+
+to
+
+```
+"addresses": {
+  "description": "Array of Contact Address Objects. See below for details.",
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/AddressListContacts"
+  }
+}
+```
+
+<hr>
+
+`Emails` Removed
+
+<hr>
+
+In "MenuFull":
+
+```
+"options": {
+  "$ref": "#/definitions/OptionsListMenus"
+}
+```
+
+to
+
+```
+"options": {
+  "description": "Array of menu option objects. See below for details.",
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/Option"
+  }
+}
+```
+
+<hr>
+
+`OptionsListMenus` Removed
+
+`PhoneNumberSummary` Removed
+
+<hr>
+
+In "QueueFull":  
+
+```
+"members": {
+  "$ref": "#/definitions/Members"
+}
+```
+
+to
+
+```
+"members": {
+  "description": "Array of Member Objects. Non-virtual account extensions or phone numbers. See below for details.",
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/Member"
+  }
+}
+```
+
+<hr>
+
+`Members` Removed
+
+<hr>
+
+In "Members":
+
+Changed:  
+From `"description": "The Full SMS Object includes all of the properties in the SMS Summary Object, along with several more."`  
+To `"description": "The Full SMS Object is identical to the SMS Summary Object. See above for details."`
+
+<hr>
+
+`SmsSummary` Removed
+
+<hr>
+
+Removed:  
+```
+"AvailableNumbersFull": {
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/AvailableNumberFull"
+  }
+}
+```  
+Changed `AvailableNumberFull` to `AvailableNumbersFull`
+
+<hr>
+
+`AvailableNumberSummary` Removed
+
+<hr>
+
+In "PhoneNumbersRegionFull":  
+`npa` changed type from `string` to `integer`
+`nxx` changed type from `string` to `integer`
+
+<hr>
+
+`GroupByListPhoneNumbersRegions` Removed
+
+`SortIdArray` Removed
 
 <hr>
 
