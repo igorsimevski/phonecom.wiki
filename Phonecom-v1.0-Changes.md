@@ -1,25 +1,23 @@
 Changes:
 
-|Before|After|
-|------|-----|
-|List Accounts
-```
-<ul><li>"responses": {</ul></li>
+## List Accounts
+
+<pre>
+"responses": {
   "200": {
     "description": "OK",
     "schema": {
-      "$ref": "#/definitions/ListAccountsFull"
+      "$ref": "#/definitions/ListAccounts<b>Full</b>"
     }
   },
   "401": {
     "$ref": "#/responses/response401"
   }
-},
-```
-|
-List Accounts
+}
+</pre>
 
-```"responses": {
+<pre>
+"responses": {
   "200": {
     "description": "OK",
     "schema": {
@@ -29,6 +27,5 @@ List Accounts
   "401": {
     "$ref": "#/responses/response401"
   }
-},
-```
-|
+}
+</pre>
