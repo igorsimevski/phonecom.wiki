@@ -1,5 +1,7 @@
 Changes:
 
+# In Paths
+
 ## List Accounts
 
 *Before*
@@ -800,3 +802,92 @@ This parameter is removed:
   }
 }
 </pre>
+
+# In Parameters
+
+Removed:  
+```
+"callLogIdParam": {
+  "name": "callLog_id",
+  "in": "path",
+  "description": "Call Log ID",
+  "required": true,
+  "type": "integer"
+}
+```
+
+# In Definitions
+
+*Before*
+<pre>
+"CreateDeviceParams": {
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Device Name"
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        <b>"$ref": "#/definitions/Line"</b>
+      },
+      "description": "List of line objects"
+    }
+  }
+}
+</pre>
+
+*After*
+<pre>
+"CreateDeviceParams": {
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Device Name"
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        <b>"type": "object"</b>
+      }
+      "description": "List of line objects"
+    }
+  }
+}</pre>
+
+<hr>
+
+In "CreateSmsParams"  
+Added:  
+```
+"extension_id": {
+  "type": "integer",
+  "description": "ID of Extension where the sms is saved"
+}
+```
+
+<hr>
+
+In "CreateSubaccountParams"  
+Changed description of `username` property:  
+`"description": "Sub account user name"`  
+to  
+`"description": "Sub account password"`  
+
+<hr>
+
+In "CreateTrunkParams"  
+Removed:  
+```
+"required": [
+  "name",
+  "url"
+]
+```
+
+Property `url` changed to `uri`
+
+<hr>
+
