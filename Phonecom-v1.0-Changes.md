@@ -1571,8 +1571,7 @@ to
       "description": "Country with which this number is associated, if known. Otherwise NULL."
     }
   }
-}
-</pre>
+}</pre>
 
 <hr>
 
