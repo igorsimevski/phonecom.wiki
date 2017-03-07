@@ -112,8 +112,8 @@ Changes:
 }
 </pre>
 
-*Before* `"description": "See Call Logs for more detail."`  
-*After* `"description": "Fetch a list of call logs associated with your account."`
+*Before* `"description": "Fetch a list of call logs associated with your account."`  
+*After* `"description": "See Call Logs for more detail."`
 
 ### Get call log doesn't exist
 
