@@ -1101,10 +1101,8 @@ Changed `ListCallLogsFull` to `ListCallLogs`
 
 <hr>
 
-`GroupsFull` Removed
-
-`ListGroupsSummary` Removed
-
+`GroupsFull` Removed  
+`ListGroupsSummary` Removed  
 `GroupsSummary` Removed
 
 </hr>
