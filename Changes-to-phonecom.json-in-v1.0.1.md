@@ -64,6 +64,8 @@ Added:
 }
 </pre>
 
+<hr>
+
 In "FilterListAvailableNumbers":  
 Changed `npa` type from `integer` to `string`  
 
