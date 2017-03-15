@@ -128,3 +128,62 @@ In `/accounts/{account_id}/media`
 
 *Added:*
 <pre>
+"callIdParam": {
+  "name": "call_id",
+  "in": "path",
+  "description": "Call ID",
+  "required": true,
+  "type": "string"
+}
+</pre>
+
+## In definitions
+
+*Added:*
+<pre>
+"CreateMediaParams": {
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of media"
+    },
+    "origin": {
+      "type": "string",
+      "description": "'tts', 'file'"
+    },
+    "type": {
+      "type": "string",
+      "description": "'hold_music', 'greeting'"
+    },
+    "tts_voice": {
+      "type": "string",
+      "description": "'allison', 'amy', 'belle', 'callie', 'callieq', 'dallas', 'damien', 'david', 'designerdave', 'diane', 'diesel', 'dog', 'duchess', 'duncan', 'emily', 'evilgenius', 'frank', 'french-fry', 'gregory', 'isabelle', 'jean-pierre', 'jerkface', 'katrin', 'kayla', 'kidaroo', 'lawrence', 'layo', 'linda', 'marta', 'matthias', 'miguel', 'millie', 'princess', 'ransomnote', 'robin', 'shouty', 'shygirl', 'tamika', 'tophat', 'vittoria', 'vixen', 'vlad', 'walter', 'whispery', 'william', 'wiseguy', 'zach'"
+    },
+    "tts_text": {
+      "type": "string",
+      "description": "Text used for text-to-speech conversion, maximum 800 characters"
+    },
+    "is_temparary": {
+      "type": "string",
+      "description": "'Y', 'N'. Media file is temporary, will be deleted after a specified period."
+    },
+    "expiration_date": {
+      "type": "integer",
+      "description": "If is_temporary is 'Y', media will be deleted after the specified time in seconds"
+    },
+    "duration": {
+      "type": "integer",
+      "description": "Length of media in seconds"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Notes about the media object"
+    },
+    "randomized": {
+      "type": "string",
+      "description": "'Y', 'N'. Start playing the media file in random location, instead of from the beginning"
+    }
+  }
+}
+</pre>
