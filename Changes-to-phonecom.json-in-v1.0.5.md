@@ -72,7 +72,6 @@ And **moved** `post` in `/accounts/{account_id}/media/tts`
 
 <hr>
 
-## In media
 Before `"/accounts/{account_id}/media/{recording_id}"`  
 After `"/accounts/{account_id}/media/{media_id}"`
 
