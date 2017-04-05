@@ -269,10 +269,10 @@ Changed
 Before  
 <pre>
 "route": {
-  "type": "array",
-  "items": {
+  "type": <b>"array"</b>,
+  <i>"items": {
     "type": "string"
-  },
+  },</i>
   "description": "Route object lookup (must belong to this extension)"
 }
 </pre>
@@ -280,8 +280,159 @@ Before
 After  
 <pre>
 "route": {
-  "type": "string",
+  "type": <b>"string"</b>,
   "description": "Route object lookup (must belong to this extension)"
 }
 </pre>
 
+In `CreatePhoneNumberParams > Properties`:  
+Added  
+<pre>
+"caller_id": {
+  "$ref": "#/definitions/CallerIdPhoneNumber",
+  "description": "Caller ID object"
+},": {
+  "$ref": "#/definitions/SmsForwardingParams",
+  "description": "SMS Forwarding Object, or NULL"
+},
+"call_notifications": {
+  "$ref": "#/definitions/CallNotifications",
+  "description": "Call Notifications object"
+}
+</pre>
+
+Removed  
+<pre>
+"caller_id[name]": {
+  "type": "string",
+  "description": "Caller ID name"
+},
+"caller_id[type]": {
+  "type": "string",
+  "description": "Caller ID type"
+},
+"sms_forwarding[type]": {
+  "type": "string",
+  "description": "'application' or 'extension'"
+},
+"sms_forwarding[application]": {
+  "type": "object",
+  "description": "Application lookup object"
+},
+"sms_forwarding[extension]": {
+  "type": "object",
+  "description": "Extension lookup object"
+},
+"call_notifications[emails]": {
+  "type": "array",
+  "description": "Call notifications for emails. Can be a single email or an array of emails",
+  "items": {
+    "type": "string"
+  }
+},
+"call_notifications[sms]": {
+  "type": "string",
+  "description": "Call notification for SMS"
+}
+</pre>
+
+<hr>
+
+Added:  
+<pre>
+"SmsForwardingParams": {
+  "description": "SMS Forwarding Object, or NULL",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "description": "Can be \"extension\" or \"application\"",
+      "pattern": "extension|application"
+    },
+    "extension": {
+      "type": "integer",
+      "description": "Required if type = \"extension\". Extension that messages should be directed to. Output is an Extension Summary Object. Input must be an Extension Lookup Object."
+    },
+    "application": {
+      "type": "integer",
+      "description": "Required if type = \"application\". Application that messages should be directed to. Output is an Application Summary Object. Input must be an Application Lookup Object."
+    }
+  }
+}
+</pre>
+
+<hr>
+
+In `ReplacePhoneNumberParams > Properties`  
+Added  
+<pre>
+"caller_id": {
+  "$ref": "#/definitions/CallerIdPhoneNumber",
+  "description": "Caller ID object"
+},
+"sms_forwarding": {
+  "$ref": "#/definitions/SmsForwardingParams",
+  "description": "SMS Forwarding Object, or NULL"
+},
+"call_notifications": {
+  "$ref": "#/definitions/CallNotifications",
+  "description": "Call Notifications object"
+}
+</pre>
+
+Removed  
+<pre>
+"caller_id[name]": {
+  "type": "string",
+  "description": "Caller ID name"
+},
+"caller_id[type]": {
+  "type": "string",
+  "description": "Caller ID type"
+},
+"sms_forwarding[type]": {
+  "type": "string",
+  "description": "'application' or 'extension'"
+},
+"sms_forwarding[application]": {
+  "type": "object",
+  "description": "Application lookup object"
+},
+"sms_forwarding[extension]": {
+  "type": "object",
+  "description": "Extension lookup object"
+},
+"call_notifications[emails]": {
+  "type": "array",
+  "description": "Call notifications for emails. Can be a single email or an array of emails",
+  "items": {
+    "type": "string"
+  }
+},
+"call_notifications[sms]": {
+  "type": "string",
+  "description": "Call notification for SMS"
+}
+</pre>
+
+<hr>
+
+In `CallerIdPhoneNumber > Properties`  
+Changed  
+Before  
+<pre>
+"type": {
+  "type": "string",
+  "description": "Can be \"business\" or \"personal\"",
+  "pattern": <b>"extension|application"</b>
+}
+</pre>
+
+After  
+<pre>
+"type": {
+  "type": "string",
+  "description": "Can be \"business\" or \"personal\"",
+  "pattern": <b>"business|personal"</b>
+}
+</pre>
